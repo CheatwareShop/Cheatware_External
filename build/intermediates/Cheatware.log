@@ -1,0 +1,107 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(536,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(537,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  entry.cpp
+  aimbot.cpp
+  esp.cpp
+  image_handler.cpp
+  menu.cpp
+  misc.cpp
+  globals.cpp
+  driver.cpp
+  custom.cpp
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_impl_dx9.cpp
+  imgui_impl_win32.cpp
+  imgui_widgets.cpp
+  drawing.cpp
+  image.cpp
+  overlay.cpp
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\imgui_widgets.cpp(2431,134): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  utils.cpp
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(42,43): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(44,43): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(52,43): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(54,43): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(143,50): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(145,50): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(153,47): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(155,47): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(163,49): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\imgui\custom.cpp(165,49): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/images/image_handler.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'entry.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/esp/esp.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/misc/misc.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/menu/menu.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/aimbot/aimbot.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/menu/ui/render/drawing/drawing.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\entry.cpp(4,10): error C1083: Cannot open include file: 'utils.hpp': No such file or directory
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\images\image_handler.cpp(7,87): warning C4267: 'argument': conversion from 'size_t' to 'UINT', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(4,87): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(4,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(194,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\misc\misc.cpp(317,27): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(195,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(249,28): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(250,28): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(253,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(255,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(257,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(259,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(279,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(560,71): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(560,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(612,111): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(612,96): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(619,116): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(619,101): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(625,116): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(625,101): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(634,116): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(634,101): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(640,116): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(640,101): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(650,111): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(650,96): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(652,108): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(652,93): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(654,108): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\esp\esp.cpp(654,93): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/menu/ui/render/overlay.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\aimbot\aimbot.cpp(690,76): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\aimbot\aimbot.cpp(690,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\utils\utils.h(72,15): warning C4091: 'static ': ignored on left of 'Matrix3' when no variable is declared
+  (compiling source file 'cheat/utils/utils.cpp')
+  
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\ui\render\overlay.cpp(31,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(38,27): warning C4083: expected ')'; found identifier 'C4267'
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(39,27): warning C4083: expected ')'; found identifier 'C4244'
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(92,70): warning C4267: 'argument': conversion from 'size_t' to 'UINT', possible loss of data
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(308,9): error C2046: case statement not within a switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(383,9): error C2046: case statement not within a switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(549,9): error C2046: case statement not within a switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(557,9): error C2046: case statement not within a switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(565,9): error C2046: case statement not within a switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(381,13): error C2043: break statement not within loop or switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(547,13): error C2043: break statement not within loop or switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(555,13): error C2043: break statement not within loop or switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(563,13): error C2043: break statement not within loop or switch statement
+C:\Users\ryder\Downloads\Cheatware\Cheatware\cheat\menu\menu.cpp(1096,4): error C2043: break statement not within loop or switch statement

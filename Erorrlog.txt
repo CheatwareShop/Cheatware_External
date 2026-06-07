@@ -1,0 +1,70 @@
+'=': conversion from 'int' to 'float', possible loss of data
+case statement not within a switch statement
+break statement not within loop or switch statement
+case statement not within a switch statement
+break statement not within loop or switch statement
+case statement not within a switch statement
+break statement not within loop or switch statement
+case statement not within a switch statement
+break statement not within loop or switch statement
+case statement not within a switch statement
+break statement not within loop or switch statement
+Cannot open include file: 'utils.hpp': No such file or directory
+Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
+Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+'argument': conversion from 'int' to 'float', possible loss of data
+'argument': conversion from 'int' to 'float', possible loss of data
+'argument': conversion from 'int' to 'float', possible loss of data
+'argument': conversion from 'int' to 'float', possible loss of data
+'initializing': conversion from 'float' to 'int', possible loss of data
+'initializing': conversion from 'float' to 'int', possible loss of data
+'=': conversion from 'int' to 'float', possible loss of data
+'=': conversion from 'int' to 'float', possible loss of data
+'=': conversion from 'int' to 'float', possible loss of data
+'=': conversion from 'int' to 'float', possible loss of data
+'=': conversion from 'int' to 'float', possible loss of data
+'initializing': conversion from 'double' to 'float', possible loss of data
+'argument': conversion from 'int' to 'float', possible loss of data
+'argument': conversion from 'int' to 'float', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'size_t' to 'UINT', possible loss of data
+expected ')'; found identifier 'C4267'
+expected ')'; found identifier 'C4244'
+'argument': conversion from 'size_t' to 'UINT', possible loss of data
+'+=': conversion from 'float' to 'int', possible loss of data
+'-=': conversion from 'float' to 'int', possible loss of data
+'+=': conversion from 'float' to 'int', possible loss of data
+'-=': conversion from 'float' to 'int', possible loss of data
+'+=': conversion from 'float' to 'int', possible loss of data
+'-=': conversion from 'float' to 'int', possible loss of data
+'+=': conversion from 'float' to 'int', possible loss of data
+'-=': conversion from 'float' to 'int', possible loss of data
+'+=': conversion from 'float' to 'int', possible loss of data
+'-=': conversion from 'float' to 'int', possible loss of data
+'argument': conversion from 'float' to 'int', possible loss of data
+'initializing': conversion from 'double' to 'float', possible loss of data
+'initializing': conversion from 'double' to 'float', possible loss of data
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
+'static ': ignored on left of 'Matrix3' when no variable is declared
